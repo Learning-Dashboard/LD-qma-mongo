@@ -28,6 +28,7 @@ public class Constants {
     public static final String VALUE = "value";
     static final String DATA_SOURCE = "datasource";
     static final String PROJECT = "project";
+    static final String SCOPE = "scope";
     static final String RATIONALE = "info";
     static final String MISSING_FACTORS = "missing_factors";
     static final String MISSING_METRICS = "missing_metrics";

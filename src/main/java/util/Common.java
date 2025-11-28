@@ -47,6 +47,7 @@ public class Common {
                     metricEval.setDescription(Queries.getStringFromObjectOrDefault(doc.get(Constants.DESCRIPTION), ""));
                     metricEval.setProject(Queries.getStringFromObjectOrDefault(doc.get(Constants.PROJECT), ""));
                     metricEval.setFactors(Queries.getArrayListFromObject(doc.get(Constants.ARRAY_FACTORS)));
+                    metricEval.setScope(Queries.getStringFromObjectOrDefault(doc.get(Constants.SCOPE), ""));
 
                 }
             }

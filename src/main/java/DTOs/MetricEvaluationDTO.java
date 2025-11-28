@@ -4,9 +4,17 @@ import java.util.List;
 
 public class MetricEvaluationDTO extends ElemenEvaluationtDTO {
     List<String> factors;
+    private String scope;
 
     public MetricEvaluationDTO(String ID, String name, String description, String projectID,
-                               List<EvaluationDTO> evaluations, List<String> factors) {
+                               List<EvaluationDTO> evaluations, List<String> factors, String scope) {
+        super(ID, name, description, projectID, evaluations);
+        setFactors(factors);
+        setScope(scope);
+    }
+
+    public MetricEvaluationDTO(String ID, String name, String description, String projectID,
+                              List<EvaluationDTO> evaluations, List<String> factors) {
         super(ID, name, description, projectID, evaluations);
         setFactors(factors);
     }
@@ -26,6 +34,14 @@ public class MetricEvaluationDTO extends ElemenEvaluationtDTO {
 
     public List<String> getFactors() {
         return this.factors;
+    }
+
+     public String getScope() {
+        return scope;
+    }
+
+    public void setScope(String scope) {
+        this.scope = scope;
     }
     
 }
